@@ -1,14 +1,12 @@
 # robots.txt for Read & Recommend
 
+# Pinterest can fetch Pin artwork
+User-agent: Pinterestbot
+User-agent: Pinterest
+Allow: /images/pinterest/
+Disallow: /.git/
+
 User-agent: *
-Allow: /
-
-# Blog content
-Allow: /blog/
-Allow: /books/
-Allow: /authors/
-
-# Block non-content paths
 Disallow: /.git/
 Disallow: /images/pinterest/
 
